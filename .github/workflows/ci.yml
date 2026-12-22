@@ -1,0 +1,12 @@
+name: Monorepo CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  required-gate:
+    name: CI / Required Gate
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ensaio sintetico #128"
