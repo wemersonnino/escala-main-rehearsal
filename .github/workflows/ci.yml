@@ -9,4 +9,4 @@ jobs:
     name: CI / Required Gate
     runs-on: ubuntu-latest
     steps:
-      - run: echo "ensaio sintetico #128"
+      - run: echo "ensaio sintetico 128"
